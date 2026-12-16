@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "config": {
+    "initialBankMinutes": null,
+    "roundLimitSeconds": 240
+  },
+  "teams": [
+    {
+      "id": "A",
+      "name": "Artificial Lie-telligence",
+      "score": 0,
+      "timeMs": 0
+    },
+    {
+      "id": "B",
+      "name": "The Lie-ability Department",
+      "score": 0,
+      "timeMs": 0
+    },
+    {
+      "id": "C",
+      "name": "Lie-cycle Management",
+      "score": 0,
+      "timeMs": 0
+    }
+  ],
+  "round": 1,
+  "roundUsedMs": 0,
+  "phase": "setup",
+  "running": false,
+  "guessIsTrue": null,
+  "actualIsTrue": null,
+  "rounds": [],
+  "history": [],
+  "savedAt": null
+}
