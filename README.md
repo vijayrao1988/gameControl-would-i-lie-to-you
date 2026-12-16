@@ -16,7 +16,7 @@ Only the questioning team's cumulative bank counts down. Each interrogation is c
 
 Select the questioning captain’s guess with the **True** (green) or **False** (red) radio buttons. Then, when the storyteller reveals, click **Storyteller: TRUE** or **Storyteller: LIE**. A large splash shows the actual answer and the point winner. Matching choices automatically award one point to the questioning team; different choices award one point to the defending team. Click **Continue**, then **Next round**. A guess is required before the reveal buttons become available.
 
-File connection, backups, full-screen mode, undo, score/time corrections, clearing data and host reminders are in the collapsible left **Host controls** panel. Hide it for a clean shared screen. Entering full-screen mode closes the panel automatically.
+File connection, backups, full-screen mode, undo, score/time corrections, clearing data and host reminders are in the collapsible left **Host controls** panel. All housekeeping feedback, save status, setup forms, manual correction forms and confirmation prompts remain inside that panel. Hide it for a clean shared screen. Entering full-screen mode closes the panel automatically. The captain’s guess, storyteller answer splash and automatic score result remain on the audience screen.
 
 There is no fixed round count. The six-round pattern repeats:
 
@@ -50,3 +50,9 @@ Copy the whole folder. For GitHub, the provided `.gitignore` excludes live `game
 ## Verification
 
 The gameplay logic has automated checks for independent time banks, four-minute caps, paused recovery, scoring, undo, corrections, ending the game and progression beyond 12 rounds. All four guess/reveal combinations, automatic scoring, duplicate-reveal protection, reveal undo and saved verdicts were also checked. UI source checks covered the side-panel toggle and reveal flow using a DOM adapter. Native browser preview was unavailable. Browser file-picker/read-write permission, appearance and full-screen behavior still need a rehearsal in Chrome or Edge on the presentation laptop.
+
+## Christmas TV Studio theme
+
+The show title uses BBC Studios’ published artwork, preserving the original collage lettering: https://calama.bbcstudios.com/api/assets/2eff43fa-abc6-46ac-a76c-3857ad76842d . The festive blue studio background was generated for this Christmas gathering. Both images are embedded in the HTML for offline use. The title, scores and clocks are larger, with a gold highlight on the questioning team. Background decorations stay still during questioning. The reveal animation lasts less than half a second and respects reduced-motion preferences.
+
+Matching introduction slides and six-per-A4 card design samples are maintained separately. They are not part of the public game-data repository.
